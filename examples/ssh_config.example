@@ -1,0 +1,12 @@
+# Copy outside the repository and replace values with your own.
+# Never put a password or the contents of a private key into this file.
+Host lab-gpu
+    HostName lab.example.invalid
+    User your_account
+    Port 22
+    IdentityFile ~/.ssh/lab_gpu_ed25519
+    IdentitiesOnly yes
+    ForwardAgent no
+    HostKeyAlgorithms ssh-ed25519
+    StrictHostKeyChecking yes
+    ConnectTimeout 10
